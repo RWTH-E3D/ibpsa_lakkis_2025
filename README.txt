@@ -1,3 +1,7 @@
+# Enhancing transfer learning for building energy data time series using pattern-based hidden Markov models
+
+This repository is the official implementation of [Enhancing transfer learning for building energy data time series using pattern-based hidden Markov models][https://doi.org/10.26868/25222708.2025.1312]
+
 01_pre-processing :	pre-processing code
 			dataset description code
 			electricity and metadata from Building data Genome Project 2
